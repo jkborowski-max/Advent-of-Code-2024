@@ -1,4 +1,4 @@
-with open("C:\\Users\\jkborowski\\OneDrive - The Perse School\\Programming\\Advent of Code\\2024\\inputs\\Day1.txt") as file:
+with open("inputs/Day1.txt") as file:
     nums = file.read().split("\n")
 
 

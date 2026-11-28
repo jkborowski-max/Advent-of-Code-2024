@@ -1,4 +1,4 @@
-with open("C:/Users/jkborowski/OneDrive - The Perse School/Programming/Advent of Code/2024/inputs/Day3.txt") as file:
+with open("inputs/Day3.txt") as file:
     data = file.read()
 
 

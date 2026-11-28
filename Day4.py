@@ -1,6 +1,6 @@
 import numpy as np
 
-with open("C:/Users/jkborowski/OneDrive - The Perse School/Programming/Advent of Code/2024/inputs/Day4.txt") as file:
+with open("inputs/Day4.txt") as file:
     data = file.read().split("\n")
 
 data = [list(i) for i in data]

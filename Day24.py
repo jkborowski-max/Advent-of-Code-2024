@@ -1,6 +1,6 @@
 import re
 
-with open("C:/Users/jkborowski/OneDrive - The Perse School/Programming/Advent of Code/2024/inputs/Day24.txt") as file:
+with open("inputs/Day24.txt") as file:
     data = file.read().split("\n\n")
 
 sec1, sec2 = data
